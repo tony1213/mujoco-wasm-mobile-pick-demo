@@ -1,0 +1,168 @@
+<?xml version="1.0"?>
+<!-- 自动生成（tools/gen-demo-robot.mjs），请勿手改。原创演示机器人，只用基本形状。 -->
+<robot name="demo_mobile_manipulator">
+  <link name="base_link">
+    <inertial><origin xyz="0 0 0.2"/><mass value="40"/><inertia ixx="1.02533" iyy="1.392" izz="2.03333" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0.2" rpy="0 0 0"/><geometry><box size="0.6 0.5 0.24"/></geometry><material name=""><color rgba="0.2 0.25 0.32 1"/></material></visual>
+    <visual><origin xyz="0 0 0.09" rpy="0 0 0"/><geometry><box size="0.62 0.52 0.02"/></geometry><material name=""><color rgba="0.12 0.12 0.14 1"/></material></visual>
+    <visual><origin xyz="0.301 0 0.25" rpy="0 0 0"/><geometry><box size="0.02 0.3 0.05"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.2" rpy="0 0 0"/><geometry><box size="0.6 0.5 0.24"/></geometry></collision>
+  </link>
+  <link name="left_wheel_link">
+    <inertial><origin xyz="0 0 0"/><mass value="1"/><inertia ixx="0.00173333" iyy="0.0032" izz="0.00173333" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.08" length="0.04"/></geometry><material name=""><color rgba="0.1 0.1 0.1 1"/></material></visual>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.04" length="0.042"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.08" length="0.04"/></geometry></collision>
+  </link>
+  <link name="right_wheel_link">
+    <inertial><origin xyz="0 0 0"/><mass value="1"/><inertia ixx="0.00173333" iyy="0.0032" izz="0.00173333" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.08" length="0.04"/></geometry><material name=""><color rgba="0.1 0.1 0.1 1"/></material></visual>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.04" length="0.042"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.08" length="0.04"/></geometry></collision>
+  </link>
+  <link name="caster_front_link">
+    <inertial><origin xyz="0 0 0"/><mass value="0.1"/><inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><sphere radius="0.035"/></geometry><material name=""><color rgba="0.12 0.12 0.14 1"/></material></visual>
+  </link>
+  <link name="caster_rear_link">
+    <inertial><origin xyz="0 0 0"/><mass value="0.1"/><inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><sphere radius="0.035"/></geometry><material name=""><color rgba="0.12 0.12 0.14 1"/></material></visual>
+  </link>
+  <link name="mast_link">
+    <inertial><origin xyz="0 0 0.36"/><mass value="4"/><inertia ixx="0.181333" iyy="0.176133" izz="0.0118667" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0.36" rpy="0 0 0"/><geometry><box size="0.1 0.16 0.72"/></geometry><material name=""><color rgba="0.9 0.91 0.93 1"/></material></visual>
+    <visual><origin xyz="0.052 0 0.36" rpy="0 0 0"/><geometry><box size="0.012 0.04 0.66"/></geometry><material name=""><color rgba="0.12 0.12 0.14 1"/></material></visual>
+    <collision><origin xyz="0 0 0.36" rpy="0 0 0"/><geometry><box size="0.1 0.16 0.72"/></geometry></collision>
+  </link>
+  <link name="carriage_link">
+    <inertial><origin xyz="0 0 0"/><mass value="1.5"/><inertia ixx="0.00725" iyy="0.00365" izz="0.0045" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><box size="0.06 0.18 0.16"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><box size="0.06 0.18 0.16"/></geometry></collision>
+  </link>
+  <link name="turret_link">
+    <inertial><origin xyz="0 0 0.02"/><mass value="1"/><inertia ixx="0.00158958" iyy="0.00158958" izz="0.0015125" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0.02" rpy="0 0 0"/><geometry><cylinder radius="0.055" length="0.1"/></geometry><material name=""><color rgba="0.9 0.91 0.93 1"/></material></visual>
+    <collision><origin xyz="0 0 0.02" rpy="0 0 0"/><geometry><cylinder radius="0.055" length="0.1"/></geometry></collision>
+  </link>
+  <link name="upper_arm_link">
+    <inertial><origin xyz="0 0 0.175"/><mass value="1.5"/><inertia ixx="0.0159125" iyy="0.0159125" izz="0.0012" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.05" length="0.1"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <visual><origin xyz="0 0 0.175" rpy="0 0 0"/><geometry><cylinder radius="0.04" length="0.35"/></geometry><material name=""><color rgba="0.9 0.91 0.93 1"/></material></visual>
+    <collision><origin xyz="0 0 0.175" rpy="0 0 0"/><geometry><cylinder radius="0.04" length="0.35"/></geometry></collision>
+  </link>
+  <link name="forearm_link">
+    <inertial><origin xyz="0 0 0.075"/><mass value="0.8"/><inertia ixx="0.001745" iyy="0.001745" izz="0.00049" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <visual><origin xyz="0 0 0.075" rpy="0 0 0"/><geometry><cylinder radius="0.035" length="0.15"/></geometry><material name=""><color rgba="0.9 0.91 0.93 1"/></material></visual>
+    <collision><origin xyz="0 0 0.075" rpy="0 0 0"/><geometry><cylinder radius="0.035" length="0.15"/></geometry></collision>
+  </link>
+  <link name="forearm2_link">
+    <inertial><origin xyz="0 0 0.075"/><mass value="0.6"/><inertia ixx="0.0012786" iyy="0.0012786" izz="0.0003072" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0.075" rpy="0 0 0"/><geometry><cylinder radius="0.032" length="0.15"/></geometry><material name=""><color rgba="0.9 0.91 0.93 1"/></material></visual>
+    <visual><origin xyz="0 0 0.01" rpy="0 0 0"/><geometry><cylinder radius="0.036" length="0.02"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.075" rpy="0 0 0"/><geometry><cylinder radius="0.032" length="0.15"/></geometry></collision>
+  </link>
+  <link name="wrist_link">
+    <inertial><origin xyz="0 0 0.02"/><mass value="0.4"/><inertia ixx="0.000143333" iyy="0.000143333" izz="0.00018" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.035" length="0.07"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <visual><origin xyz="0 0 0.02" rpy="0 0 0"/><geometry><cylinder radius="0.028" length="0.04"/></geometry><material name=""><color rgba="0.9 0.91 0.93 1"/></material></visual>
+    <collision><origin xyz="0 0 0.02" rpy="0 0 0"/><geometry><cylinder radius="0.028" length="0.04"/></geometry></collision>
+  </link>
+  <link name="gripper_link">
+    <inertial><origin xyz="0 0 0.015"/><mass value="0.4"/><inertia ixx="0.000593333" iyy="0.000113333" izz="0.000646667" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 0.015" rpy="0 0 0"/><geometry><box size="0.05 0.13 0.03"/></geometry><material name=""><color rgba="0.12 0.12 0.14 1"/></material></visual>
+    <collision><origin xyz="0 0 0.015" rpy="0 0 0"/><geometry><box size="0.05 0.13 0.03"/></geometry></collision>
+  </link>
+  <link name="finger_left_link">
+    <inertial><origin xyz="0 0.006 0.035"/><mass value="0.05"/><inertia ixx="0.0000210167" iyy="0.0000228167" izz="0.000003" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0.006 0.035" rpy="0 0 0"/><geometry><box size="0.024 0.012 0.07"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0.006 0.035" rpy="0 0 0"/><geometry><box size="0.024 0.012 0.07"/></geometry></collision>
+  </link>
+  <link name="finger_right_link">
+    <inertial><origin xyz="0 -0.006 0.035"/><mass value="0.05"/><inertia ixx="0.0000210167" iyy="0.0000228167" izz="0.000003" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 -0.006 0.035" rpy="0 0 0"/><geometry><box size="0.024 0.012 0.07"/></geometry><material name=""><color rgba="0.95 0.55 0.15 1"/></material></visual>
+    <collision><origin xyz="0 -0.006 0.035" rpy="0 0 0"/><geometry><box size="0.024 0.012 0.07"/></geometry></collision>
+  </link>
+  <link name="gripper_tcp">
+    
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/><child link="left_wheel_link"/>
+    <origin xyz="0 0.275 0.08" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/><child link="right_wheel_link"/>
+    <origin xyz="0 -0.275 0.08" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="caster_front_joint" type="fixed">
+    <parent link="base_link"/><child link="caster_front_link"/>
+    <origin xyz="0.22 0 0.035" rpy="0 0 0"/>
+  </joint>
+  <joint name="caster_rear_joint" type="fixed">
+    <parent link="base_link"/><child link="caster_rear_link"/>
+    <origin xyz="-0.22 0 0.035" rpy="0 0 0"/>
+  </joint>
+  <joint name="mast_joint" type="fixed">
+    <parent link="base_link"/><child link="mast_link"/>
+    <origin xyz="-0.05 0 0.32" rpy="0 0 0"/>
+  </joint>
+  <joint name="lift" type="prismatic">
+    <parent link="mast_link"/><child link="carriage_link"/>
+    <origin xyz="0.08 0 0.22" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="0" upper="0.3" effort="300" velocity="0.2"/>
+  </joint>
+  <joint name="j1" type="revolute">
+    <parent link="carriage_link"/><child link="turret_link"/>
+    <origin xyz="0.08 0 0" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.6" upper="2.6" effort="40" velocity="1.5"/>
+  </joint>
+  <joint name="j2" type="revolute">
+    <parent link="turret_link"/><child link="upper_arm_link"/>
+    <origin xyz="0 0 0.07" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-2.6" upper="2.6" effort="60" velocity="2"/>
+  </joint>
+  <joint name="j3" type="revolute">
+    <parent link="upper_arm_link"/><child link="forearm_link"/>
+    <origin xyz="0 0 0.35" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-2.7" upper="2.7" effort="40" velocity="2"/>
+  </joint>
+  <joint name="j4" type="revolute">
+    <parent link="forearm_link"/><child link="forearm2_link"/>
+    <origin xyz="0 0 0.15" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.8" upper="2.8" effort="15" velocity="3"/>
+  </joint>
+  <joint name="j5" type="revolute">
+    <parent link="forearm2_link"/><child link="wrist_link"/>
+    <origin xyz="0 0 0.15" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-2.2" upper="2.2" effort="15" velocity="3"/>
+  </joint>
+  <joint name="gripper_mount" type="fixed">
+    <parent link="wrist_link"/><child link="gripper_link"/>
+    <origin xyz="0 0 0.04" rpy="0 0 0"/>
+  </joint>
+  <joint name="finger_left_joint" type="prismatic">
+    <parent link="gripper_link"/><child link="finger_left_link"/>
+    <origin xyz="0 0 0.03" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.042" effort="100" velocity="0.2"/>
+  </joint>
+  <joint name="finger_right_joint" type="prismatic">
+    <parent link="gripper_link"/><child link="finger_right_link"/>
+    <origin xyz="0 0 0.03" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.042" effort="100" velocity="0.2"/>
+    <mimic joint="finger_left_joint" multiplier="1" offset="0"/>
+  </joint>
+  <joint name="tcp_joint" type="fixed">
+    <parent link="gripper_link"/><child link="gripper_tcp"/>
+    <origin xyz="0 0 0.07" rpy="0 0 0"/>
+  </joint>
+</robot>
