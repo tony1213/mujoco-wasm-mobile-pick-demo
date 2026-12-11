@@ -1,0 +1,1 @@
+export{t as ColladaLoader}from"./ColladaLoader-DXMspXs8.js";
